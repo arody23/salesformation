@@ -22,7 +22,7 @@ export const PricingSection = () => {
         "Certificat de participation",
       ],
       ctaText: "Je choisis Essentiel",
-      ctaLink: "#essentiel",
+      ctaLink: "https://my.moneyfusion.net/692e0344e53614941fabb88a",
     },
     {
       name: "Standard",
@@ -35,7 +35,7 @@ export const PricingSection = () => {
         "Pack bonus : 3 modèles de proposition de partenariat",
       ],
       ctaText: "Je choisis Standard",
-      ctaLink: "#standard",
+      ctaLink: "https://my.moneyfusion.net/692e05f1e53614941fabcd6d",
     },
     {
       name: "Premium",
@@ -47,7 +47,7 @@ export const PricingSection = () => {
         "Coaching privé de 45 min",
       ],
       ctaText: "Je choisis Premium",
-      ctaLink: "#premium",
+      ctaLink: "https://my.moneyfusion.net/692e0715e53614941fabd401",
     },
   ];
 
