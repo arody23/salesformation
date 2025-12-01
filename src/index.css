@@ -26,8 +26,8 @@ All colors MUST be HSL.
     --muted: 0 0% 15%;
     --muted-foreground: 0 0% 65%;
 
-    --accent: 202 91% 56%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 52 91% 56%;
+    --accent-foreground: 0 0% 10%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
@@ -40,7 +40,9 @@ All colors MUST be HSL.
 
     --gradient-primary: linear-gradient(135deg, hsl(202 91% 56%), hsl(182 91% 56%));
     --gradient-hero: linear-gradient(90deg, hsl(202 91% 56%), hsl(182 91% 56%), hsl(52 91% 56%));
+    --gradient-accent: linear-gradient(135deg, hsl(52 91% 56%), hsl(45 91% 60%));
     --glow-primary: 0 0 40px hsl(202 91% 56% / 0.4);
+    --glow-accent: 0 0 40px hsl(52 91% 56% / 0.5);
     --shadow-card: 0 10px 40px -10px hsl(202 91% 56% / 0.2);
 
     --sidebar-background: 0 0% 8%;
