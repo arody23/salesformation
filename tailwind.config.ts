@@ -64,9 +64,11 @@ export default {
       backgroundImage: {
         'gradient-primary': 'var(--gradient-primary)',
         'gradient-hero': 'var(--gradient-hero)',
+        'gradient-accent': 'var(--gradient-accent)',
       },
       boxShadow: {
         'glow': 'var(--glow-primary)',
+        'glow-accent': 'var(--glow-accent)',
         'card': 'var(--shadow-card)',
       },
       borderRadius: {
